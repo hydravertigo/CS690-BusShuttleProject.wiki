@@ -6,3 +6,10 @@ This document is for a semi-technical person to run and maintain this applicatio
 * Download the executable named `BusShuttleProject.zip`
 * Unzip it on your local system
 
+### Running the application
+* Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+* Go inside the directory you have unzipped
+* Run the following command in a terminal
+  * `dotnet BusShuttle.dll`
+
+
